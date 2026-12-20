@@ -1,0 +1,58 @@
+/* Cores principais */
+:root {
+    --castanho-escuro: #3B2418;
+    --castanho: #795438;
+    --creme: #F5EBDD;
+    --dourado: #C49A55;
+    --branco: #FFFFFF;
+}
+
+/* Configuração geral */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--creme);
+    color: var(--castanho-escuro);
+    font-family: Georgia, serif;
+}
+
+/* Cabeçalho */
+header {
+    background-color: var(--castanho-escuro);
+    color: var(--branco);
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Identidade */
+.identidade {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.identidade img {
+    width: 65px;
+}
+
+/* Navegação */
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: var(--branco);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--dourado);
+}

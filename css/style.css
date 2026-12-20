@@ -1,0 +1,158 @@
+body {
+    margin: 0;
+    padding: 10px;
+    background-color: #111111;
+    color: white;
+    font-family: Arial, "Segoe UI", sans-serif;
+    line-height: 1.5;
+}
+
+header {
+    background-color: #1a1a1a;
+    padding: 15px 40px;
+    border-bottom: 1px solid #d6b66c;
+    display: flex; /* coloca os elementos lado a lado*/
+    justify-content: space-between; /* distribui o espaço entre os elementos*/
+    align-items: center; /* alinha os elementos verticalmente ao centro*/
+}
+
+nav a {
+    color: #d6b66c;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+    padding: 10px;
+    transition: color 0.3s ease, background-color 0.3s ease;
+     /* 0.3s — duração da transição
+        ease — faz a transição começar e terminar suavemente*/
+}
+
+nav a:hover {
+    color: #111111;  /* suaviza a mudança da cor do texto.*/
+    background-color: #d6b66c; /* suaviza a mudança da cor de fundo.*/
+    border-radius: 5px; /* */
+}
+
+.identidade {display: flex; align-items: center; gap: 15px;}
+.identidade h1 {color: #d6b66c; font-size: 24px; margin: 0;}
+.identidade img {width: 70px; height: 70px; object-fit: contain;}
+
+.apresentacao {text-align: center; padding: 100px 20px; min-height: 400px;}
+.apresentacao p {font-size: 18px; color: #cccccc;}
+.apresentacao h1 {font-size: 42px; color: white; font-weight: bold;}
+.apresentacao h2 {font-size: 28px; color: #d6b66c;}
+
+.botao {
+    text-decoration: none; /* retira o sublinhado */
+    color: #111111; /* texto preto */
+    background-color: #d6b66c; /* fundo dourado*/
+    padding: 12px 25px; /* espaço interior do botão*/
+    border-radius: 5px; /* cantos ligeiramente arredondados*/
+    display: inline-block; /* permite aplicar as dimensões e o espaçamento.*/
+    font-weight: bold; /* texto a negrito*/
+    transition: 0.3s;
+}
+.botao:hover {background-color: white;} /* muda o fundo para branco quando passas o rato.*/
+
+footer {background-color: #1a1a1a; text-align: center; padding: 10px; border-top: 1px solid #d6b66c; color: #cccccc;}
+footer h3 {color: #d6b66c;}
+footer p {margin: 5px;}
+
+.sobre {padding: 20px; text-align: left;}
+.conteudo-sobre {display: flex; align-items: center; gap: 30px;}
+.conteudo-sobre img {width: 250px; height: 300px; object-fit: cover; border-radius: 10px;}
+.conteudo-sobre p {font-size: 18px; line-height: 1.8; color: #cccccc;}
+
+.lista-servicos {display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;}
+.cartao-servico {background-color: #242424; padding: 25px; border-radius: 10px; border: 1px solid #d6b66c; transition: 0.3s;}
+.cartao-servico h2 {color: #d6b66c;}
+.cartao-servico:hover {transform: translateY(-5px); background-color: #333;}
+.servicos {margin-bottom: 50px;}
+
+.lista-projetos {display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px;}
+.cartao-projeto {background-color: #242424; padding: 25px; border-radius: 10px; border: 1px solid #d6b66c; transition: 0.3s;}
+.cartao-projeto h2 {color: #d6b66c;}
+.cartao-projeto:hover {transform: translateY(-5px); background-color: #333;}
+.estado-projeto {color: #d6b66c; background-color: #111111; font-weight: bold; border-radius: 10px; padding: 8px 12px; display: inline-block;}
+
+.informacoes-contacto {display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px;}
+.cartao-contacto {background-color: #242424; padding: 25px; border-radius: 10px; border: 1px solid #d6b66c; transition: 0.3s;}
+.cartao-contacto h2 {color: #d6b66c;}
+.cartao-contacto p {color: #cccccc; font-size: 16px; line-height: 1.5;}
+.cartao-contacto:hover {transform: translateY(-5px); background-color: #333;}
+.cartao-contacto a {color: #d6b66c; text-decoration: none;}
+.cartao-contacto a:hover {text-decoration: underline;}
+.contactos,.portfolio {margin-bottom: 50px;}
+
+/* BOTÃO VER PROJETO */
+.botao-projeto {margin-top: 10x; display: block; width: fit-content; color: #111111; background-color: #d6b66c; text-decoration: none; font-weight: bold; padding: 10px 20px; border-radius: 5px; transition: 0.3s;}
+.botao-projeto:hover {background-color: white;}
+
+/* CARTÕES DAS TECNOLOGIAS E COMPETÊNCIAS */
+.tecnologias,
+.competencias {margin-top: 50px; margin-bottom: 50px;}
+
+.tecnologias h2,
+.competencias h2 {color: #d6b66c; margin-bottom: 25px;}
+
+.tecnologias article,
+.competencias article {background-color: #242424; padding: 20px; border: 1px solid #d6b66c; border-radius: 10px; transition: 0.3s;}
+
+.tecnologias article h3,
+.competencias article h3 {color: #d6b66c;}
+
+.tecnologias article p,
+.competencias article p {color: #cccccc;}
+
+.tecnologias article:hover,
+.competencias article:hover {transform: translateY(-5px); background-color: #333333;}
+
+/* ORGANIZAÇÃO DAS TECNOLOGIAS */
+.tecnologias > div { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;}
+
+/* ORGANIZAÇÃO DAS COMPETÊNCIAS */
+.competencias {display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;}
+.competencias h2 {grid-column: 1 / -1;}
+
+
+/* ==========================================
+   RESPONSIVIDADE
+   Tablets e telemóveis
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    /* CABEÇALHO */
+    header {flex-direction: column; align-items: center; gap: 20px;}
+
+    /* NAVEGAÇÃO */
+    nav {display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;}
+
+    /* LINKS DA NAVEGAÇÃO */
+    nav a {margin-left: 0; font-size: 14px;}
+
+
+    /* PÁGINA INICIAL */
+    .apresentacao {text-align: center; padding: 50px 20px; min-height: auto;}
+    .apresentacao h1 {font-size: 32px;}
+    .apresentacao h2 {font-size: 23px;}
+
+
+    /* PÁGINA SOBRE MIM */
+    .sobre {padding: 15px;}
+    .conteudo-sobre {flex-direction: column; text-align: center;}
+    .conteudo-sobre img {max-width: 100%;}
+
+
+    /* CARTÕES DE SERVIÇOS */
+    .lista-servicos {grid-template-columns: 1fr;}
+
+    /* CARTÕES DO PORTFÓLIO */
+    .lista-projetos {grid-template-columns: 1fr;}
+
+    /* CARTÕES DE CONTACTOS */
+    .informacoes-contacto {grid-template-columns: 1fr;}
+
+    .tecnologias > div,
+    .competencias {grid-template-columns: 1fr;}
+}

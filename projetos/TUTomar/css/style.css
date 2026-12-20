@@ -1,0 +1,390 @@
+body {
+    background-color: rgb(207, 221, 233);
+ /* margin: 0px; */
+    margin: 0;
+}
+
+/* ======================= HEADER ======================*/
+header {
+    background-color: rgb(75, 75, 100);
+    color: aliceblue;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: rgb(255, 255, 255);
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav ul {
+    list-style: none;
+    margin: 10px;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+/*
+nav a:hover {
+    background: rgb(111, 111, 236);
+    color: #48fd00;
+}
+*/
+
+nav a:hover {
+    background: rgb(70, 70, 190);
+}
+
+
+/* ======================= FOOTER ======================*/
+footer {
+    background-color: rgb(75, 75, 100);
+    color: aliceblue;
+    text-align: center;
+    padding: 1px;
+    padding-top: 5px;
+
+    /* Fixar o footer*/
+    position: static;
+    bottom: auto;
+    left: 0;
+    width: 100%;
+}
+
+footer h3 {
+    margin-top: 2px;
+    margin-bottom: 5px;
+}
+
+footer p {
+    font-size: 14px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+/* ======================= SECTION APRESENTACAO ======================*/
+/* section de apresentação*/
+.apresentacao {
+    text-align: center;
+    padding: 10px;
+    margin: 10px;
+}
+
+.apresentacao h2 {
+    font-size: 30px;
+    color: rgb(70, 70, 190);
+    margin-bottom: 10px;
+}
+
+.apresentacao p {
+    font-size: 20px;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: auto;
+}
+
+.botao-linhas {
+    display: inline-block;
+    background-color: rgb(111, 111, 236);
+    color: white;
+    border-radius: 10%;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.botao-linhas:hover {
+    background-color: rgb(70, 70, 190);
+    transform: translateY(3px);
+}
+
+.imagem-autocarro {
+    width: 300px;
+    max-width: 100%;
+    border-radius: 10%;
+}
+
+/* ======================= Secção Informações ======================*/
+/* Secção de Informações*/
+.informacoes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+
+    flex-wrap: wrap;
+    align-items: stretch;
+}
+
+.informacoes article {
+    background-color: white;
+    border-radius: 5%;
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    flex: 1;
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.informacoes article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.informacoes article h3 {
+    color: rgb(70 70 190);
+    font-size: 22px;
+    margin-top: 0;
+}
+
+.informacoes article p {
+    font-size: 16px;
+    line-height: 1.2;
+    color: rgb(58, 53, 53);
+}
+
+.informacoes article a {
+    display: inline-block;
+    background-color: rgb(111, 111, 236);
+    color: white;
+    border-radius: 10%;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.informacoes article a:hover {
+    background-color: rgb(70, 70, 190);
+    transform: translateY(-3px);
+}
+
+.informacoes article:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+/* ======================= Para Ecrans Reduzidos ======================*/
+@media (max-width: 600px) {
+    .imagem-autocarro {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .informacoes {
+        flex-direction: column;
+    }
+
+    nav ul {
+        list-style: none;
+        margin: 10px;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .apresentacao h2 {
+        font-size: 24px;
+    }
+
+    .apresentacao p {
+        font-size: 16px;
+    }
+
+    .apresentacao {
+        padding: 10px;
+        margin: 5px;
+    }
+
+
+}
+
+
+/* ======================= Pagina LINHAS ======================*/
+/*   ==== linhas ====*/
+.linha-azul {
+    border-top: 6px solid blue;
+}
+
+.linha-verde {
+    border-top: 6px solid green;
+}
+
+.linha-amarela {
+    border-top: 6px solid yellow;
+}
+
+.linha-rosa {
+    border-top: 6px solid pink;
+}
+
+/* Cores dos botões das linhas */
+
+.informacoes article a.botao-azul {
+    background-color: blue;
+    color: white;
+}
+
+.informacoes article a.botao-verde {
+    background-color: green;
+    color: white;
+}
+
+.informacoes article a.botao-amarelo {
+    background-color: yellow;
+    color: black;
+}
+
+.informacoes article a.botao-rosa {
+    background-color: pink;
+    color: black;
+}
+
+.informacoes article a.botao-azul:hover {
+    background-color: darkblue;
+}
+
+.informacoes article a.botao-verde:hover {
+    background-color: darkgreen;
+}
+
+.informacoes article a.botao-amarelo:hover {
+    background-color: goldenrod;
+}
+
+.informacoes article a.botao-rosa:hover {
+    background-color: hotpink;
+}
+
+
+/* ==== Percurso das linhas ==== */
+
+.percurso {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.percurso h2 {
+    text-align: center;
+    color: rgb(70, 70, 190);
+}
+
+.paragem {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 5px 0;
+}
+
+.ponto {
+    width: 16px;
+    height: 16px;
+    background-color: blue;
+    border: 3px solid white;
+    border-radius: 50%;
+    box-shadow: 0 0 0 2px blue;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.paragem p {
+    font-size: 17px;
+}
+
+/* Linha que liga as paragens */
+
+.paragens {
+    position: relative;
+}
+
+.paragem {
+    position: relative;
+}
+
+.paragem:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    left: 9px;
+    top: 17px;
+    bottom: -20px;
+    width: 3px;
+    background-color: blue;
+    z-index: 0;
+}
+
+.paragem:first-child {
+    padding-top: 0;
+}
+
+
+/* ======================= Pagina LINHA AZUL ======================*/
+/* ==== Seletor de dias ==== */
+
+.seletor-dias {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.botao-dia {
+    background-color: white;
+    color: rgb(70, 70, 190);
+    border: 2px solid rgb(70, 70, 190);
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao-dia:hover,
+.botao-dia.ativo {
+    background-color: rgb(70, 70, 190);
+    color: white;
+}
+
+/* Esconder os botões radio */
+.seletor-dias input[type="radio"] {
+    display: none;
+}
+
+.seletor-dias .botao-dia {
+    display: inline-block;
+    cursor: pointer;
+}
+
+.seletor-dias input[type="radio"]:checked + .botao-dia {
+    background-color: rgb(70, 70, 190);
+    color: white;
+}
+
+/* Mostrar apenas o percurso dos dias úteis */
+.percurso-fim-semana {
+    display: none;
+}
+
+/* Quando o fim de semana está selecionado */
+body:has(#fim-semana:checked) .percurso-uteis {
+    display: none;
+}
+
+body:has(#fim-semana:checked) .percurso-fim-semana {
+    display: block;
+}
