@@ -1,3 +1,8 @@
+
+/* ==========================================
+   1. CONFIGURAÇÕES GERAIS
+   ========================================== */
+
 body {
     margin: 0;
     padding: 10px;
@@ -7,13 +12,36 @@ body {
     line-height: 1.5;
 }
 
+
+/* ==========================================
+   2. CABEÇALHO E NAVEGAÇÃO
+   ========================================== */
+
 header {
     background-color: #1a1a1a;
     padding: 15px 40px;
     border-bottom: 1px solid #d6b66c;
-    display: flex; /* coloca os elementos lado a lado*/
-    justify-content: space-between; /* distribui o espaço entre os elementos*/
-    align-items: center; /* alinha os elementos verticalmente ao centro*/
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.identidade {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.identidade h1 {
+    color: #d6b66c;
+    font-size: 24px;
+    margin: 0;
+}
+
+.identidade img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
 }
 
 nav a {
@@ -22,149 +50,29 @@ nav a {
     margin-left: 20px;
     font-size: 16px;
     padding: 10px;
-    transition: color 0.3s ease, background-color 0.3s ease;
-     /* 0.3s — duração da transição
-        ease — faz a transição começar e terminar suavemente*/
+    transition: 0.3s;
 }
 
 nav a:hover {
-    color: #111111;  /* suaviza a mudança da cor do texto.*/
-    background-color: #d6b66c; /* suaviza a mudança da cor de fundo.*/
-    border-radius: 5px; /* */
+    color: #111111;
+    background-color: #d6b66c;
+    border-radius: 5px;
 }
-
-.identidade {display: flex; align-items: center; gap: 15px;}
-.identidade h1 {color: #d6b66c; font-size: 24px; margin: 0;}
-.identidade img {width: 70px; height: 70px; object-fit: contain;}
-
-.apresentacao {text-align: center; padding: 100px 20px; min-height: 400px;}
-.apresentacao p {font-size: 18px; color: #cccccc;}
-.apresentacao h1 {font-size: 42px; color: white; font-weight: bold;}
-.apresentacao h2 {font-size: 28px; color: #d6b66c;}
-
-.botao {
-    text-decoration: none; /* retira o sublinhado */
-    color: #111111; /* texto preto */
-    background-color: #d6b66c; /* fundo dourado*/
-    padding: 12px 25px; /* espaço interior do botão*/
-    border-radius: 5px; /* cantos ligeiramente arredondados*/
-    display: inline-block; /* permite aplicar as dimensões e o espaçamento.*/
-    font-weight: bold; /* texto a negrito*/
-    transition: 0.3s;
-}
-.botao:hover {background-color: white;} /* muda o fundo para branco quando passas o rato.*/
-
-footer {background-color: #1a1a1a; text-align: center; padding: 10px; border-top: 1px solid #d6b66c; color: #cccccc;}
-footer h3 {color: #d6b66c;}
-footer p {margin: 5px;}
-
-.sobre {padding: 20px; text-align: left;}
-.conteudo-sobre {display: flex; align-items: center; gap: 30px;}
-.conteudo-sobre img {width: 250px; height: 300px; object-fit: cover; border-radius: 10px;}
-.conteudo-sobre p {font-size: 18px; line-height: 1.8; color: #cccccc;}
-
-.lista-servicos {display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;}
-.cartao-servico {background-color: #242424; padding: 25px; border-radius: 10px; border: 1px solid #d6b66c; transition: 0.3s;}
-.cartao-servico h2 {color: #d6b66c;}
-.cartao-servico:hover {transform: translateY(-5px); background-color: #333;}
-.servicos {margin-bottom: 50px;}
-
-.lista-projetos {display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px;}
-.cartao-projeto {background-color: #242424; padding: 25px; border-radius: 10px; border: 1px solid #d6b66c; transition: 0.3s;}
-.cartao-projeto h2 {color: #d6b66c;}
-.cartao-projeto:hover {transform: translateY(-5px); background-color: #333;}
-.estado-projeto {color: #d6b66c; background-color: #111111; font-weight: bold; border-radius: 10px; padding: 8px 12px; display: inline-block;}
-
-.informacoes-contacto {display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px;}
-.cartao-contacto {background-color: #242424; padding: 25px; border-radius: 10px; border: 1px solid #d6b66c; transition: 0.3s;}
-.cartao-contacto h2 {color: #d6b66c;}
-.cartao-contacto p {color: #cccccc; font-size: 16px; line-height: 1.5;}
-.cartao-contacto:hover {transform: translateY(-5px); background-color: #333;}
-.cartao-contacto a {color: #d6b66c; text-decoration: none;}
-.cartao-contacto a:hover {text-decoration: underline;}
-.contactos,.portfolio {margin-bottom: 50px;}
-
-/* BOTÃO VER PROJETO */
-.botao-projeto {margin-top: 10x; display: block; width: fit-content; color: #111111; background-color: #d6b66c; text-decoration: none; font-weight: bold; padding: 10px 20px; border-radius: 5px; transition: 0.3s;}
-.botao-projeto:hover {background-color: white;}
-
-/* CARTÕES DAS TECNOLOGIAS E COMPETÊNCIAS */
-.tecnologias,
-.competencias {margin-top: 50px; margin-bottom: 50px;}
-
-.tecnologias h2,
-.competencias h2 {color: #d6b66c; margin-bottom: 25px;}
-
-.tecnologias article,
-.competencias article {background-color: #242424; padding: 20px; border: 1px solid #d6b66c; border-radius: 10px; transition: 0.3s;}
-
-.tecnologias article h3,
-.competencias article h3 {color: #d6b66c;}
-
-.tecnologias article p,
-.competencias article p {color: #cccccc;}
-
-.tecnologias article:hover,
-.competencias article:hover {transform: translateY(-5px); background-color: #333333;}
-
-/* ORGANIZAÇÃO DAS TECNOLOGIAS */
-.tecnologias > div { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;}
-
-/* ORGANIZAÇÃO DAS COMPETÊNCIAS */
-.competencias {display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;}
-.competencias h2 {grid-column: 1 / -1;}
 
 
 /* ==========================================
-   RESPONSIVIDADE
-   Tablets e telemóveis
+   3. AVISO DE DESENVOLVIMENTO
    ========================================== */
 
-@media (max-width: 768px) {
-
-    /* CABEÇALHO */
-    header {flex-direction: column; align-items: center; gap: 20px;}
-
-    /* NAVEGAÇÃO */
-    nav {display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;}
-
-    /* LINKS DA NAVEGAÇÃO */
-    nav a {margin-left: 0; font-size: 14px;}
-
-
-    /* PÁGINA INICIAL */
-    .apresentacao {text-align: center; padding: 50px 20px; min-height: auto;}
-    .apresentacao h1 {font-size: 32px;}
-    .apresentacao h2 {font-size: 23px;}
-
-
-    /* PÁGINA SOBRE MIM */
-    .sobre {padding: 15px;}
-    .conteudo-sobre {flex-direction: column; text-align: center;}
-    .conteudo-sobre img {max-width: 100%;}
-
-
-    /* CARTÕES DE SERVIÇOS */
-    .lista-servicos {grid-template-columns: 1fr;}
-
-    /* CARTÕES DO PORTFÓLIO */
-    .lista-projetos {grid-template-columns: 1fr;}
-
-    /* CARTÕES DE CONTACTOS */
-    .informacoes-contacto {grid-template-columns: 1fr;}
-
-    .tecnologias > div,
-    .competencias {grid-template-columns: 1fr;}
-}
-
-<!-- aviso-->
 .aviso {
     background-color: #242424;
     color: white;
     border: 1px solid #d6b66c;
     padding: 20px;
-    margin: 20px;
+    max-width: 700px;
+    margin: 20px auto 10px;
     border-radius: 8px;
+    text-align: center;
 }
 
 .aviso strong {
@@ -178,4 +86,484 @@ footer p {margin: 5px;}
 .aviso span {
     color: #d6b66c;
     font-size: 14px;
+}
+
+
+/* ==========================================
+   4. APRESENTAÇÃO PRINCIPAL
+   ========================================== */
+
+.apresentacao {
+    min-height: 65vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 10% 60px;
+    text-align: center;
+}
+
+.conteudo-apresentacao {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.apresentacao .subtitulo {
+    color: #d6b66c;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.apresentacao h1 {
+    font-size: 48px;
+    color: white;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.apresentacao h2 {
+    font-size: 28px;
+    color: #d6b66c;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.descricao {
+    color: #cccccc;
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 650px;
+}
+
+
+/* ==========================================
+   5. BOTÕES
+   ========================================== */
+
+.botao {
+    text-decoration: none;
+    color: #111111;
+    background-color: #d6b66c;
+    padding: 12px 25px;
+    border-radius: 5px;
+    display: inline-block;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: white;
+}
+
+.botoes-apresentacao {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.botao-secundario {
+    text-decoration: none;
+    color: #d6b66c;
+    border: 1px solid #d6b66c;
+    padding: 12px 25px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.botao-secundario:hover {
+    background-color: #d6b66c;
+    color: #111111;
+}
+
+.botao-projeto {
+    margin-top: 10px;
+    display: block;
+    width: fit-content;
+    color: #111111;
+    background-color: #d6b66c;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.botao-projeto:hover {
+    background-color: white;
+}
+
+
+/* ==========================================
+   6. PÁGINA SOBRE MIM
+   ========================================== */
+
+.sobre {
+    padding: 20px;
+    text-align: left;
+}
+
+.conteudo-sobre {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.conteudo-sobre img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.conteudo-sobre p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #cccccc;
+}
+
+
+/* ==========================================
+   7. PÁGINA DE SERVIÇOS
+   ========================================== */
+
+.lista-servicos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.cartao-servico {
+    background-color: #242424;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #d6b66c;
+    transition: 0.3s;
+}
+
+.cartao-servico h2 {
+    color: #d6b66c;
+}
+
+.cartao-servico:hover {
+    transform: translateY(-5px);
+    background-color: #333333;
+}
+
+.servicos {
+    margin-bottom: 50px;
+}
+
+
+/* ==========================================
+   8. PÁGINA DE PORTFÓLIO
+   ========================================== */
+
+.lista-projetos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.cartao-projeto {
+    background-color: #242424;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #d6b66c;
+    transition: 0.3s;
+}
+
+.cartao-projeto h2 {
+    color: #d6b66c;
+}
+
+.cartao-projeto:hover {
+    transform: translateY(-5px);
+    background-color: #333333;
+}
+
+.estado-projeto {
+    color: #d6b66c;
+    background-color: #111111;
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 8px 12px;
+    display: inline-block;
+}
+
+.portfolio {
+    margin-bottom: 50px;
+}
+
+
+/* ==========================================
+   9. PÁGINA DE CONTACTOS
+   ========================================== */
+
+.informacoes-contacto {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.cartao-contacto {
+    background-color: #242424;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #d6b66c;
+    transition: 0.3s;
+}
+
+.cartao-contacto h2 {
+    color: #d6b66c;
+}
+
+.cartao-contacto p {
+    color: #cccccc;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.cartao-contacto:hover {
+    transform: translateY(-5px);
+    background-color: #333333;
+}
+
+.cartao-contacto a {
+    color: #d6b66c;
+    text-decoration: none;
+}
+
+.cartao-contacto a:hover {
+    text-decoration: underline;
+}
+
+.contactos {
+    margin-bottom: 50px;
+}
+
+
+/* ==========================================
+   10. TECNOLOGIAS E COMPETÊNCIAS
+   ========================================== */
+
+.tecnologias,
+.competencias {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.tecnologias h2,
+.competencias h2 {
+    color: #d6b66c;
+    margin-bottom: 25px;
+}
+
+.tecnologias article,
+.competencias article {
+    background-color: #242424;
+    padding: 20px;
+    border: 1px solid #d6b66c;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.tecnologias article h3,
+.competencias article h3 {
+    color: #d6b66c;
+}
+
+.tecnologias article p,
+.competencias article p {
+    color: #cccccc;
+}
+
+.tecnologias article:hover,
+.competencias article:hover {
+    transform: translateY(-5px);
+    background-color: #333333;
+}
+
+.tecnologias > div {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.competencias {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.competencias h2 {
+    grid-column: 1 / -1;
+}
+
+
+/* ==========================================
+   11. RODAPÉ MINIMALISTA
+   ========================================== */
+
+footer {
+    background-color: #111111;
+    border-top: 1px solid #d6b66c;
+    padding: 35px 20px 15px;
+    text-align: center;
+    color: #cccccc;
+}
+
+/* Marca e identidade */
+
+.footer-marca {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.footer-marca img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.footer-marca h3 {
+    color: #d6b66c;
+    font-size: 24px;
+    margin: 0;
+}
+
+.footer-marca p {
+    color: #cccccc;
+    margin: 0;
+}
+
+/* Descrição */
+
+.footer-descricao {
+    color: #cccccc;
+    margin-bottom: 25px;
+}
+
+/* Direitos reservados */
+
+.footer-final {
+    border-top: 1px solid #444444;
+    padding-top: 15px;
+}
+
+.footer-final p {
+    color: #cccccc;
+    font-size: 14px;
+    margin: 0;
+}
+
+.footer-final strong {
+    color: #d6b66c;
+}
+
+
+/* ==========================================
+   12. RESPONSIVIDADE
+   Tablets e telemóveis
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    /* Cabeçalho */
+
+    header {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    /* Navegação */
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        margin-left: 0;
+        font-size: 14px;
+    }
+
+    /* Aviso */
+
+    .aviso {
+        margin: 15px auto;
+    }
+
+    /* Página inicial */
+
+    .apresentacao {
+        padding: 40px 20px;
+        min-height: auto;
+    }
+
+    .apresentacao h1 {
+        font-size: 32px;
+    }
+
+    .apresentacao h2 {
+        font-size: 23px;
+    }
+
+    /* Sobre Mim */
+
+    .sobre {
+        padding: 15px;
+    }
+
+    .conteudo-sobre {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .conteudo-sobre img {
+        max-width: 100%;
+    }
+
+    /* Serviços */
+
+    .lista-servicos {
+        grid-template-columns: 1fr;
+    }
+
+    /* Portefólio */
+
+    .lista-projetos {
+        grid-template-columns: 1fr;
+    }
+
+    /* Contactos */
+
+    .informacoes-contacto {
+        grid-template-columns: 1fr;
+    }
+
+    /* Tecnologias e competências */
+
+    .tecnologias > div,
+    .competencias {
+        grid-template-columns: 1fr;
+    }
+
+    /* Rodapé */
+
+    .footer-marca {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .footer-descricao {
+        font-size: 14px;
+    }
 }
