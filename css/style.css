@@ -800,7 +800,9 @@ footer {
 }
 
 
-/* pagina contactos*/
+
+
+
 
 /* =================================
    PÁGINA DE CONTACTOS
@@ -897,7 +899,6 @@ footer {
 }
 
 /* RESPONSIVIDADE */
-
 @media (max-width: 600px) {
 
     .pagina-contactos {
