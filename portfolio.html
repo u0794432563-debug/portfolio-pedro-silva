@@ -1,22 +1,47 @@
 <!DOCTYPE html>
 <html lang="pt-PT">
     <head>
-        <title> Pedro Silva | Desenvolvimento Web</title>
+        <title>Portefólio | Pedro Silva — Desenvolvimento Web</title>
 
-        <!-- Metadados-->
+        <!-- Metadados -->
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Pedro Silva — Desenvolvimento Web. Criação de sites modernos, funcionais e responsivos para empresas e pequenos negócios.">
+        <meta name="description" content="Portefólio de Pedro Silva: websites para empresas e pequenos negócios e programas em C e C++. Entra e escolhe a área que queres ver.">
+        <meta name="author" content="Pedro Silva">
+        <meta name="theme-color" content="#111111">
+        <link rel="canonical" href="https://u0794432563-debug.github.io/portfolio-pedro-silva/portfolio.html">
+
+        <!-- Open Graph (WhatsApp, Facebook, LinkedIn) -->
+        <meta property="og:type" content="website">
+        <meta property="og:locale" content="pt_PT">
+        <meta property="og:site_name" content="Pedro Silva — Desenvolvimento Web">
+        <meta property="og:title" content="Portefólio | Pedro Silva — Desenvolvimento Web">
+        <meta property="og:description" content="Portefólio de Pedro Silva: websites para empresas e pequenos negócios e programas em C e C++. Entra e escolhe a área que queres ver.">
+        <meta property="og:url" content="https://u0794432563-debug.github.io/portfolio-pedro-silva/portfolio.html">
+        <meta property="og:image" content="https://u0794432563-debug.github.io/portfolio-pedro-silva/imagens/og-image.png">
+
+        <!-- Twitter / X -->
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Portefólio | Pedro Silva — Desenvolvimento Web">
+        <meta name="twitter:description" content="Portefólio de Pedro Silva: websites para empresas e pequenos negócios e programas em C e C++. Entra e escolhe a área que queres ver.">
+        <meta name="twitter:image" content="https://u0794432563-debug.github.io/portfolio-pedro-silva/imagens/og-image.png">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+
         <link rel="stylesheet" href="css/style.css">
         <link rel="icon" type="image/png" href="imagens/favicon.png">
     </head>
 
     <body>
 
+        <a href="#conteudo" class="saltar-conteudo">Saltar para o conteúdo</a>
+
         <header>
             <div class="identidade">
                 <img src="imagens/logotipo.png" alt="Logótipo Pedro Silva">
-                <h1> Pedro Silva</h1>
+                <span class="identidade-nome">Pedro Silva</span>
             </div>
             
             <nav>
@@ -28,30 +53,24 @@
             </nav>
         </header>
 
-        <main class="portfolio">
-            <h1>Os Meus Projetos</h1>
-            <section class="lista-projetos">
-                <article class="cartao-projeto">
-                    <h2> TUTomar</h2>
-                    <p> Website informativo dedicado aos Transportes Urbanos de Tomar, com informações sobre linhas, horários e frota.</p>
-                    <p class="estado-projeto"> Em Desenvolvimento</p>
-                    <a href="projetos/TUTomar/index.html" class="botao-projeto"  target="_blank" rel="noopener noreferrer"> Ver projeto</a>
-                </article>
+        <main class="portfolio" id="conteudo">
+            <h1>Portefólio</h1>
+            <p> O meu trabalho divide-se em duas áreas. Escolhe por onde queres começar.</p>
+            <div class="areas">
+                <a class="cartao-area" href="sites.html">
+                    <span class="rotulo">Área 01</span>
+                    <h2>Sites</h2>
+                    <p> Websites para empresas e pequenos negócios: informação, restauração e serviços locais.</p>
+                    <span class="seta">Ver sites →</span>
+                </a>
 
-                <article class="cartao-projeto">
-                    <h2> Website de um Restaurante.</h2>
-                    <p> Website para um restaurante, com apresentação do espaço, menu, especialidades, horários de funcionamento e contactos.</p>
-                    <p class="estado-projeto"> Em Desenvolvimento</p>
-                    <a href="projetos/Pastelaria/index.html" class="botao-projeto"  target="_blank" rel="noopener noreferrer"> Ver projeto</a>
-                </article>
-
-                <article class="cartao-projeto">
-                    <h2> Website de uma Funerária</h2>
-                    <p> Website institucional com um design clássico e tradicional, desenvolvido para apresentar serviços e informações.</p>
-                    <p class="estado-projeto"> Em Desenvolvimento</p>
-                    <a href="projetos/Funeraria/index.html" class="botao-projeto"  target="_blank" rel="noopener noreferrer"> Ver projeto</a>
-                </article>
-            </section>
+                <a class="cartao-area" href="programas.html">
+                    <span class="rotulo">Área 02</span>
+                    <h2>Programas</h2>
+                    <p> Programas escritos em C e C++, do cálculo à gestão de dados e ficheiros.</p>
+                    <span class="seta">Ver programas →</span>
+                </a>
+            </div>
         </main>
 
         <footer>

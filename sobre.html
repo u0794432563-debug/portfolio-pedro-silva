@@ -1,22 +1,47 @@
 <!DOCTYPE html>
 <html lang="pt-PT">
     <head>
-        <title> Pedro Silva | Desenvolvimento Web</title>
+        <title>Sobre Mim | Pedro Silva — Desenvolvimento Web</title>
 
-        <!-- Metadados-->
+        <!-- Metadados -->
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Pedro Silva — Desenvolvimento Web. Criação de sites modernos, funcionais e responsivos para empresas e pequenos negócios.">
+        <meta name="description" content="Conhece o Pedro Silva, estudante de Informática – Sistemas, com interesse em desenvolvimento web, hardware, redes e sistemas operativos.">
+        <meta name="author" content="Pedro Silva">
+        <meta name="theme-color" content="#111111">
+        <link rel="canonical" href="https://u0794432563-debug.github.io/portfolio-pedro-silva/sobre.html">
+
+        <!-- Open Graph (WhatsApp, Facebook, LinkedIn) -->
+        <meta property="og:type" content="website">
+        <meta property="og:locale" content="pt_PT">
+        <meta property="og:site_name" content="Pedro Silva — Desenvolvimento Web">
+        <meta property="og:title" content="Sobre Mim | Pedro Silva — Desenvolvimento Web">
+        <meta property="og:description" content="Conhece o Pedro Silva, estudante de Informática – Sistemas, com interesse em desenvolvimento web, hardware, redes e sistemas operativos.">
+        <meta property="og:url" content="https://u0794432563-debug.github.io/portfolio-pedro-silva/sobre.html">
+        <meta property="og:image" content="https://u0794432563-debug.github.io/portfolio-pedro-silva/imagens/og-image.png">
+
+        <!-- Twitter / X -->
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Sobre Mim | Pedro Silva — Desenvolvimento Web">
+        <meta name="twitter:description" content="Conhece o Pedro Silva, estudante de Informática – Sistemas, com interesse em desenvolvimento web, hardware, redes e sistemas operativos.">
+        <meta name="twitter:image" content="https://u0794432563-debug.github.io/portfolio-pedro-silva/imagens/og-image.png">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+
         <link rel="stylesheet" href="css/style.css">
         <link rel="icon" type="image/png" href="imagens/favicon.png">
     </head>
 
     <body>
 
+        <a href="#conteudo" class="saltar-conteudo">Saltar para o conteúdo</a>
+
         <header>
             <div class="identidade">
                 <img src="imagens/logotipo.png" alt="Logótipo Pedro Silva">
-                <h1> Pedro Silva</h1>
+                <span class="identidade-nome">Pedro Silva</span>
             </div>
             
             <nav>
@@ -28,43 +53,44 @@
             </nav>
         </header>
 
-        <main class="sobre">
-            <h1> Sobre Mim</h1>
+        <main class="sobre" id="conteudo">
+            <h1>Sobre Mim</h1>
 
             <div class="conteudo-sobre">
-                <!-- imagem e apresentação -->
-                <img src="imagens/pessoal.png" alt="Fotografia de apresentação de Pedro Silva">
-                <p> Sou o Pedro Silva, estudante de Informática – Sistemas. Tenho interesse pela área das tecnologias e pelo desenvolvimento web. Gosto de criar soluções digitais, explorar novas ferramentas e desenvolver projetos que possam ser úteis para empresas e pequenos negócios.</p>
+                <img src="imagens/pessoal.png" alt="Fotografia de Pedro Silva">
+                <div>
+                    <p class="introducao"> Crio sites funcionais e responsivos para empresas e pequenos negócios, e programo em C e C++ para consolidar a base técnica por trás de tudo o que faço.</p>
+                    <p> Sou estudante de Informática – Sistemas e uso o que aprendo em projetos concretos, como o site dos transportes urbanos de Tomar. Interessa-me sobretudo resolver problemas: perceber o que o negócio precisa e traduzir isso em páginas simples de usar.</p>
+                    <p> Prefiro entregar pouco e bem feito a prometer muito. Cada projeto começa por uma conversa sobre o que faz falta, e só depois pelo código.</p>
+                </div>
             </div>
 
-            <!-- NOVA SECÇÃO 1 -->
             <section class="tecnologias">
-                <h2>Tecnologias que Conheço</h2>
+                <h2>Tecnologias que uso</h2>
 
                 <div>
                     <article>
                         <h3>HTML</h3>
-                        <p>Nível: Intermédio</p>
+                        <p>Estrutura e semântica de páginas: secções, tabelas, formulários e ligações.</p>
                     </article>
 
                     <article>
                         <h3>CSS</h3>
-                        <p>Nível: Intermédio</p>
+                        <p>Layouts responsivos, grelhas, variáveis e animações simples.</p>
                     </article>
 
                     <article>
                         <h3>C / C++</h3>
-                        <p>Nível: Intermédio</p>
+                        <p>Lógica, estruturas de dados e leitura e escrita de ficheiros.</p>
                     </article>
 
                     <article>
                         <h3>PHP</h3>
-                        <p>Nível: Iniciante</p>
+                        <p>Primeiros passos em scripts do lado do servidor e páginas dinâmicas.</p>
                     </article>
                 </div>
             </section>
 
-            <!-- NOVA SECÇÃO 2 -->
             <section class="competencias">
                 <h2>Conhecimentos de Informática</h2>
 
@@ -75,18 +101,24 @@
 
                 <article>
                     <h3>Redes Informáticas</h3>
-                    <p>Conhecimentos de configuração e funcionamento de redes.</p>
+                    <p>Configuração e funcionamento de redes locais.</p>
                 </article>
 
                 <article>
                     <h3>Sistemas Operativos</h3>
-                    <p>Conhecimentos de Windows e Linux.</p>
+                    <p>Windows e Linux no dia a dia.</p>
                 </article>
 
                 <article>
                     <h3>Programação</h3>
                     <p>Desenvolvimento de pequenos programas em C e C++.</p>
                 </article>
+            </section>
+
+            <section class="bloco-cta">
+                <h2> Queres um site para o teu negócio?</h2>
+                <p> Conta-me o que precisas e digo-te o que consigo fazer, quanto tempo leva e o que custa.</p>
+                <a href="contactos.html" class="botao"> Entrar em contacto</a>
             </section>
         </main>
 
