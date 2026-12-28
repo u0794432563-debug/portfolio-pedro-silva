@@ -1,5 +1,5 @@
 body {
-    background-color: rgb(207, 221, 233);
+    background-color: #f4f1ea;
  /* margin: 0px; */
     margin: 0;
 }
@@ -380,11 +380,182 @@ footer p {
     display: none;
 }
 
-/* Quando o fim de semana está selecionado */
-body:has(#fim-semana:checked) .percurso-uteis {
+/* Alternância dos percursos:
+   1. Via classe no body (script no fim da página, funciona em todos os browsers)
+   2. Fallback em CSS puro para quem tem JavaScript desativado mas suporta :has() */
+body.dia-fim-semana .percurso-uteis {
     display: none;
 }
 
-body:has(#fim-semana:checked) .percurso-fim-semana {
+body.dia-fim-semana .percurso-fim-semana {
     display: block;
+}
+
+@supports selector(:has(*)) {
+    body:has(#fim-semana:checked) .percurso-uteis {
+        display: none;
+    }
+
+    body:has(#fim-semana:checked) .percurso-fim-semana {
+        display: block;
+    }
+}
+
+
+
+/* ======================= Página HORÁRIOS ======================*/
+.horarios-wrapper {
+    max-width: 950px;
+    margin: 0 auto 50px;
+    padding: 0 10px;
+    overflow-x: auto;
+}
+
+.tabela-horarios {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tabela-horarios caption {
+    padding: 15px;
+    font-weight: bold;
+    font-size: 18px;
+    color: rgb(70, 70, 190);
+}
+
+.tabela-horarios th,
+.tabela-horarios td {
+    padding: 14px 16px;
+    text-align: left;
+    font-size: 16px;
+    border-bottom: 1px solid #e4e4ee;
+}
+
+.tabela-horarios thead th {
+    background-color: rgb(75, 75, 100);
+    color: aliceblue;
+}
+
+.tabela-horarios tbody th {
+    color: rgb(58, 53, 53);
+    white-space: nowrap;
+}
+
+.tabela-horarios tbody tr:hover {
+    background-color: #f3f3fa;
+}
+
+.nota-horarios {
+    margin-top: 15px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: rgb(90, 90, 110);
+    text-align: center;
+}
+
+/* Etiquetas de cor das linhas (tabela de horários) */
+.etiqueta-linha {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.etiqueta-azul {
+    background-color: blue;
+}
+
+.etiqueta-verde {
+    background-color: green;
+}
+
+.etiqueta-amarela {
+    background-color: goldenrod;
+}
+
+.etiqueta-rosa {
+    background-color: hotpink;
+}
+
+
+/* ======================= Cores dos percursos ======================*/
+.percurso-azul .ponto {
+    background-color: blue;
+    box-shadow: 0 0 0 2px blue;
+}
+
+.percurso-azul .paragem:not(:last-child)::after {
+    background-color: blue;
+}
+
+.percurso-verde .ponto {
+    background-color: green;
+    box-shadow: 0 0 0 2px green;
+}
+
+.percurso-verde .paragem:not(:last-child)::after {
+    background-color: green;
+}
+
+.percurso-amarela .ponto {
+    background-color: goldenrod;
+    box-shadow: 0 0 0 2px goldenrod;
+}
+
+.percurso-amarela .paragem:not(:last-child)::after {
+    background-color: goldenrod;
+}
+
+.percurso-rosa .ponto {
+    background-color: hotpink;
+    box-shadow: 0 0 0 2px hotpink;
+}
+
+.percurso-rosa .paragem:not(:last-child)::after {
+    background-color: hotpink;
+}
+
+.nota-percurso {
+    max-width: 600px;
+    margin: 0 auto 40px;
+    padding: 0 15px;
+    font-size: 15px;
+    line-height: 1.6;
+    color: rgb(90, 90, 110);
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .tabela-horarios th,
+    .tabela-horarios td {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .tabela-horarios caption {
+        font-size: 16px;
+    }
+}
+
+
+/* ======================= Página NOTÍCIAS ======================*/
+.data-noticia {
+    font-size: 14px;
+    font-weight: bold;
+    color: rgb(111, 111, 236);
+    margin: 5px 0;
+}
+
+
+/* Grelha para listas com muitos cartões (frota, notícias) */
+.informacoes.grelha {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    align-items: stretch;
 }

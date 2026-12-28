@@ -1,40 +1,106 @@
 <!DOCTYPE html>
 <html lang="pt-PT">
-    <head>
-        <title> Funerária</title>
 
-        <!-- Metadados-->
+    <head>
+        <title>Contactos | Pedro Silva — Desenvolvimento Web</title>
+
+        <!-- Metadados -->
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="">
-        <link rel="stylesheet" href="css/style.css">
+        <meta name="description" content="Entra em contacto com Pedro Silva — Desenvolvimento Web em Tomar.">
+        <meta name="author" content="Pedro Silva">
+        <meta name="theme-color" content="#111111">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="css/contactos.css">
         <link rel="icon" type="image/png" href="imagens/favicon.png">
     </head>
 
     <body>
 
+        <a href="#conteudo" class="saltar-conteudo">Saltar para o conteúdo</a>
+
+        <!-- CABEÇALHO ORIGINAL -->
         <header>
             <div class="identidade">
-                <img src="imagens/logotipo.png" alt="Logótipo Funerária">
-                <h1> Funerária</h1>
+                <img src="imagens/logotipo.png" alt="Logótipo Pedro Silva">
+                <span class="identidade-nome">Pedro Silva</span>
             </div>
-            
+
             <nav>
                 <a href="index.html"> Início</a>
-                <a href="sobre.html"> Sobre Nós</a>
+                <a href="sobre.html"> Sobre Mim</a>
                 <a href="servicos.html"> Serviços</a>
-                <a href="necrologia.html"> Necrologia</a>
+                <a href="portfolio.html"> Portefólio</a>
                 <a href="contactos.html"> Contactos</a>
             </nav>
         </header>
 
-        
+        <!-- CONTEÚDO DOS CONTACTOS -->
+        <main class="pagina-contactos" id="conteudo">
+
+            <section class="contactos-intro">
+                <p class="subtitulo">VAMOS CONVERSAR?</p>
+                <h1>Entra em contacto</h1>
+                <p> Tens alguma questão ou um projeto em mente?
+                    Gostava de conhecer a tua ideia.
+                    Entra em contacto comigo através dos meios disponíveis.</p>
+            </section>
+
+            <section class="contactos-container">
+                <div class="contactos-card">
+                    <h2>Onde me podes encontrar?</h2>
+                    <div class="contactos-item">
+                        <span class="contactos-icone">✉</span>
+                        <div>
+                            <h3>Email</h3>
+                            <p>Contacto por email disponível brevemente.</p>
+                        </div>
+                    </div>
+
+                    <div class="contactos-item">
+                        <span class="contactos-icone">📍</span>
+                        <div>
+                            <h3>Localização</h3>
+                            <p>Tomar, Portugal</p>
+                        </div>
+                    </div>
+
+                    <div class="contactos-item">
+                        <span class="contactos-icone">💬</span>
+                        <div>
+                            <h3>WhatsApp</h3>
+                            <p>Podes entrar em contacto diretamente comigo.</p>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/351919899434" class="botao-whatsapp" target="_blank" rel="noopener noreferrer">
+                        Contactar pelo WhatsApp</a>
+                </div>
+            </section>
+        </main>
 
         <footer>
-            <h3> </h3>
-            <p>Funerária</p>
-            <p></p>
-            <p>&copy; 2026 Pedro Silva. Todos os direitos reservados.</p>
+            <div class="footer-marca">
+                <img src="imagens/logotipo.png" alt="Logótipo Pedro Silva">
+                <div>
+                    <h3>Pedro Silva</h3>
+                    <p>Desenvolvimento Web</p>
+                </div>
+            </div>
+
+            <p class="footer-descricao">
+                Criação de sites e soluções digitais para empresas e pequenos negócios.
+            </p>
+
+            <div class="footer-final">
+                <p> &copy; 2026 <strong>Pedro Silva</strong>.
+                    Todos os direitos reservados.</p>
+            </div>
         </footer>
+
     </body>
 </html>

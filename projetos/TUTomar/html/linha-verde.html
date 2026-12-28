@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+    <head>
+        <title>Linha Verde | TUTomar</title>
+
+        <!-- Metadados -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Percurso e paragens da Linha Verde dos TUTomar, entre o Hospital e a Zona Industrial.">
+        <link rel="canonical" href="https://u0794432563-debug.github.io/portfolio-pedro-silva/projetos/TUTomar/html/linha-verde.html">
+
+        <!-- Open Graph (WhatsApp, Facebook, LinkedIn) -->
+        <meta property="og:type" content="website">
+        <meta property="og:locale" content="pt_PT">
+        <meta property="og:site_name" content="TUTomar — Transportes Urbanos de Tomar">
+        <meta property="og:title" content="Linha Verde | TUTomar">
+        <meta property="og:description" content="Percurso e paragens da Linha Verde dos TUTomar, entre o Hospital e a Zona Industrial.">
+        <meta property="og:url" content="https://u0794432563-debug.github.io/portfolio-pedro-silva/projetos/TUTomar/html/linha-verde.html">
+        <meta property="og:image" content="https://u0794432563-debug.github.io/portfolio-pedro-silva/imagens/og-image.png">
+
+        <!-- Twitter / X -->
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Linha Verde | TUTomar">
+        <meta name="twitter:description" content="Percurso e paragens da Linha Verde dos TUTomar, entre o Hospital e a Zona Industrial.">
+        <meta name="twitter:image" content="https://u0794432563-debug.github.io/portfolio-pedro-silva/imagens/og-image.png">
+        <link rel="stylesheet" href="../css/style.css">
+    </head>
+
+    <body>
+
+        <header>
+            <h1> TUTomar</h1>
+
+            <nav>
+                <ul>
+                    <li><a href="../index.html"> Início</a></li>
+                    <li><a href="linhas.html"> Linhas</a></li>
+                    <li><a href="horarios.html"> Horários</a></li>
+                    <li><a href="frota.html"> Frota</a></li>
+                    <li><a href="noticias.html"> Notícias</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="apresentacao">
+
+            <!-- Título da página -->
+            <h2> Linha Verde</h2>
+
+            <!-- Texto introdutório -->
+            <p> Assegura a ligação entre o hospital, as escolas e a zona industrial da cidade.</p>
+
+            <!-- Seletor de dias -->
+            <div class="seletor-dias" role="group" aria-label="Escolhe o tipo de dia">
+                <input type="radio" name="dias" id="dias-uteis" checked>
+                <label class="botao-dia" for="dias-uteis"> Dias Úteis</label>
+
+                <input type="radio" name="dias" id="fim-semana">
+                <label class="botao-dia" for="fim-semana"> Fim de Semana</label>
+            </div>
+        </section>
+
+        <!-- Percursos -->
+        <section class="percurso percurso-verde percurso-uteis">
+            <h2>Paragens — Dias Úteis</h2>
+            <div class="paragens">
+                    <div class="paragem">
+                        <span class="ponto"></span>
+                        <p>Hospital de Tomar</p>
+                    </div>
+                    <div class="paragem">
+                        <span class="ponto"></span>
+                        <p>Escola Gualdim Pais</p>
+                    </div>
+                    <div class="paragem">
+                        <span class="ponto"></span>
+                        <p>Praça da República</p>
+                    </div>
+                    <div class="paragem">
+                        <span class="ponto"></span>
+                        <p>Mercado Municipal</p>
+                    </div>
+                    <div class="paragem">
+                        <span class="ponto"></span>
+                        <p>Avenida Cândido Madureira</p>
+                    </div>
+                    <div class="paragem">
+                        <span class="ponto"></span>
+                        <p>Zona Industrial</p>
+                    </div>
+            </div>
+        </section>
+        <section class="percurso percurso-verde percurso-fim-semana">
+            <h2>Paragens — Fim de Semana</h2>
+            <div class="paragens">
+                    <div class="paragem">
+                        <span class="ponto"></span>
+                        <p>Hospital de Tomar</p>
+                    </div>
+                    <div class="paragem">
+                        <span class="ponto"></span>
+                        <p>Mercado Municipal</p>
+                    </div>
+                    <div class="paragem">
+                        <span class="ponto"></span>
+                        <p>Zona Industrial</p>
+                    </div>
+            </div>
+        </section>
+
+        <p class="nota-percurso"> A Linha Verde circula de segunda a domingo, com menor frequência ao fim de semana e nos feriados.</p>
+
+        <footer>
+            <h3> TUTomar</h3>
+            <p> Informação sobre os transportes urbanos de
+                Tomar, para facilitar as tuas deslocações
+                pela cidade.</p>
+        </footer>
+
+        <script>
+            // Alterna o percurso entre dias úteis e fim de semana
+            (function () {
+                var fimDeSemana = document.getElementById("fim-semana");
+                if (!fimDeSemana) return;
+
+                function atualizar() {
+                    document.body.classList.toggle("dia-fim-semana", fimDeSemana.checked);
+                }
+
+                document.querySelectorAll('input[name="dias"]').forEach(function (radio) {
+                    radio.addEventListener("change", atualizar);
+                });
+
+                atualizar();
+            })();
+        </script>
+    </body>
+</html>
